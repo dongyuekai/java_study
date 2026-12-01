@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "C:\\Users\\dyk90\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot",
+    "Path": "C:\\Users\\dyk90\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin;${env:Path}"
+  }
+}
