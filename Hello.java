@@ -142,11 +142,27 @@ public class Hello {
 
         // Array工具类
 
-        int[] arr = { 3, 1, 2 };
-        Arrays.sort(arr); // 排序 → [1, 2, 3]
-        System.out.println(Arrays.toString(arr)); // 直接打印数组是地址，要用 toString
-        int[] copy = Arrays.copyOf(arr, 5); // 复制并扩容 → [1, 2, 3, 0, 0]
-        System.out.println(Arrays.toString(copy));  // [1, 2, 3, 0, 0]
+        // int[] arr = { 3, 1, 2 };
+        // Arrays.sort(arr); // 排序 → [1, 2, 3]
+        // System.out.println(Arrays.toString(arr)); // 直接打印数组是地址，要用 toString
+        // int[] copy = Arrays.copyOf(arr, 5); // 复制并扩容 → [1, 2, 3, 0, 0]
+        // System.out.println(Arrays.toString(copy));  // [1, 2, 3, 0, 0]
 
+        // Person p = new Person("zhangsan", 333);
+        // p.sayHello();
+
+        // new Counter();
+        // new Counter();
+        // System.out.println(Counter.getTotal()); 
+
+        Dog d = new Dog("旺财");
+        d.eat();
+        d.bark();
+
+        Animal a = new Dog("旺财2"); // 多态 父类声明指向子类对象
+        a.eat();
     }
+   
 }
+
+
