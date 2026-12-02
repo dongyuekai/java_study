@@ -1,6 +1,9 @@
 
 // import java.math.BigDecimal;
 import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
+import java.util.stream.Collectors;
 
 // public class Hello {
 //     public static void main(String[] args) {
@@ -155,12 +158,27 @@ public class Hello {
         // new Counter();
         // System.out.println(Counter.getTotal()); 
 
-        Dog d = new Dog("旺财");
-        d.eat();
-        d.bark();
+        // Dog d = new Dog("旺财");
+        // d.eat();
+        // d.bark();
 
-        Animal a = new Dog("旺财2"); // 多态 父类声明指向子类对象
-        a.eat();
+        // Animal a = new Dog("旺财2"); // 多态 父类声明指向子类对象
+        // a.eat();
+
+        // 用声明式的方式处理集合：像流水线一样过滤、转换、汇总
+        // List<String> names = List.of("Tom", "Jerry", "Alice", "Bob", "Tony");
+        // List<String> result = names.stream()
+        // .filter(n -> n.startsWith("T"))
+        // .map(String::toUpperCase)
+        // .sorted()
+        // .collect(Collectors.toList());
+        // System.out.println(result);
+
+        // 用Optional处理空指针：优雅地处理 null 问题
+        // Optional<String> opt = Optional.ofNullable(getName());
+        // String name = opt.orElse("匿名");
+        // opt.ifPresent(n -> System.out.println(n));
+        // String upper = opt.map(String::toUpperCase).orElse("");
     }
    
 }
